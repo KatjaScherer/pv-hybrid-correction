@@ -1,0 +1,15 @@
+# Mac, Jupyter and Python clutter
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Data stays local; only the README is published
+data/*
+!data/README.md
+
+# Credentials, in case a config file ever lands in this folder
+.*apirc
+.env
+.Rhistory
+.RData

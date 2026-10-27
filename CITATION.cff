@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated paper (see 'preferred-citation')."
+title: "Hybrid correction of reanalysis-based PV generation estimates - replication code"
+type: software
+authors:
+  - family-names: Scherer
+    given-names: Katja
+    affiliation: "House of Energy, Climate and Finance, University of Duisburg-Essen"
+    email: katja.scherer@tu-dortmund.de
+  - family-names: Pflugfelder
+    given-names: Yannik
+    affiliation: "House of Energy, Climate and Finance, University of Duisburg-Essen"
+  - family-names: Weber
+    given-names: Christoph
+    affiliation: "House of Energy, Climate and Finance, University of Duisburg-Essen"
+version: "1.0.0"
+date-released: "2026-10-27"
+license: MIT
+repository-code: "https://github.com/KatjaScherer/pv-hybrid-correction"
+keywords:
+  - photovoltaics
+  - reanalysis
+  - ERA5-Land
+  - hybrid modelling
+  - LightGBM
+  - Marktstammdatenregister
+references:
+  - type: data
+    title: "Input data for: Hybrid correction of spatial and cohort-related bias in reanalysis-based photovoltaic generation estimates"
+    authors:
+      - family-names: Scherer
+        given-names: Katja
+      - family-names: Pflugfelder
+        given-names: Yannik
+      - family-names: Weber
+        given-names: Christoph
+    doi: 10.5281/zenodo.23687762
+    publisher:
+      name: Zenodo
+    year: 2026
+preferred-citation:
+  type: unpublished
+  title: "Hybrid correction of spatial and cohort-related bias in reanalysis-based photovoltaic generation estimates"
+  authors:
+    - family-names: Scherer
+      given-names: Katja
+      affiliation: "House of Energy, Climate and Finance, University of Duisburg-Essen"
+    - family-names: Pflugfelder
+      given-names: Yannik
+      affiliation: "House of Energy, Climate and Finance, University of Duisburg-Essen"
+    - family-names: Weber
+      given-names: Christoph
+      affiliation: "House of Energy, Climate and Finance, University of Duisburg-Essen"
+  institution:
+    name: "House of Energy, Climate and Finance, University of Duisburg-Essen"
+  notes: "Working paper"
+  year: 2026
