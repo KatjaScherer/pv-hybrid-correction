@@ -139,20 +139,6 @@ that compare key sample sizes with the original analysis.
 * **Verification.** Run on the input data of the data package, the notebooks reproduce all
   results reported in the paper exactly.
 
-## Implementation notes
-
-1. **Negative Strommenge.** In notebook 02, all rows with Strommenge ≤ 0 are dropped before the
-   annual quantities are summed per unit. For units with correction bookings (for example −868 /
-   +868 / +7,298 kWh, a re-booking at a corrected tariff), the reversal is dropped and the re-booking
-   kept. The unit is then assigned 8,166 kWh instead of the net 7,298 kWh. About 3.6 % of units have
-   at least one negative row; the specific-yield (Tukey) and CF filters remove part of the affected
-   cases.
-2. **Timing of irradiance.** After de-accumulation, the SSRD value at time t is the mean irradiance
-   over the preceding hour (t−1h, t]. Solar position, decomposition and transposition are evaluated
-   at t, the end of the interval. A common convention is to evaluate solar geometry at the interval
-   midpoint (t − 30 min). The current timing shifts the geometry by half an hour, which affects
-   east- and west-facing units differently.
-
 ## Licence
 
 The code is released under the MIT licence (see [`LICENSE`](LICENSE)). The input data are not part
