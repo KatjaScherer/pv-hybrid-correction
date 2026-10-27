@@ -60,6 +60,9 @@ and BDEW. Columns used: `Date`, `Year`, `Month`, `EEG_full_feed_in_<=10kW_ct_per
 ### EEG movement data (EEG-Bewegungsdaten) 2023 and 2024 – `raw/eeg/`
 Annual EEG settlement data of the four transmission system operators,
 <https://www.netztransparenz.de/de-de/Erneuerbare-Energien-und-Umlagen/EEG/EEG-Abrechnungen/EEG-Jahresabrechnungen/EEG-Bewegungsdaten>.
+The files are included in the data package with the permission of the four transmission system
+operators; non-commercial and commercial use is permitted with the source attribution
+"Quelle: netztransparenz.de – 50Hertz Transmission GmbH, Amprion GmbH, TenneT TSO GmbH, TransnetBW GmbH".
 
 Expected file names (the TSOs publish different formats; notebook 02 handles each one):
 
