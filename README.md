@@ -67,19 +67,20 @@ downloads run in the background.
 |---|---|---|
 | Figure 1 – coverage by year | 03 | `figures/fig01_coverage_by_year.png` (the paper's version was drawn in Excel from the same numbers) |
 | Figure 2 – feed-in type, tariffs, prices | 01 | `figures/fig02_feed_in_type_tariffs.png` |
+| Table 2 – cohort-FE OLS | 05 | `tables/table2_descriptive_statistics_validation_sample.csv` |
 | Figure 3 – distribution of physical-model errors | 05 | `figures/fig03_physical_model_error_distribution.png` |
 | Figure 4 – binned errors | 06 | `figures/fig04_binned_errors.png` |
 | Figure 5 – errors by commissioning year | 06 | `figures/fig05_errors_by_commissioning_year.png` |
-| Table 2 – cohort-FE OLS | 07 | `tables/table2_ols_cohort_fe_*.csv` |
+| Table 3 – cohort-FE OLS | 07 | `tables/table3_ols_cohort_fe_*.csv` |
 | Figure 6 – LightGBM feature importance | 07 | `figures/fig06_lightgbm_feature_importance.png` |
-| Table 3 – test-sample performance | 07 | `tables/table3_test_performance.csv` |
-| Table 4 – spatial diagnostics | 07 | `tables/table4_morans_i_mae.csv`, `table4_morans_i_bias.csv`, `table4_variance_decomposition.csv` |
+| Table 4 – test-sample performance | 07 | `tables/table4_test_performance.csv` |
+| Table 5 – spatial diagnostics | 07 | `tables/table5_morans_i_mae.csv`, `table5_morans_i_bias.csv`, `table5_variance_decomposition.csv` |
 | Figure 7 – NUTS-3 MAE maps | 07 | `figures/fig07_nuts3_mae_maps.png` |
 | Figure 8 – NUTS-3 bias maps | 07 | `figures/fig08_nuts3_bias_maps.png` |
 | Figure 9 (App. A) | 06 | `figures/fig09_errors_by_commissioning_and_observation_year.png` |
-| Table 5 (App. B) – OLS without year FE | 07 | `tables/table5_ols_no_year_fe_*.csv` |
-| Table 6 (App. C) – cohort boundaries | 08 | `tables/table6_cohort_boundary_robustness.csv` |
-| Table 7 (App. D) – age × cohort | 07 | `tables/table7_cohort_age_slopes.csv` (Wald tests printed in the notebook) |
+| Table 6 (App. B) – OLS without year FE | 07 | `tables/table6_ols_no_year_fe_*.csv` |
+| Table 7 (App. C) – cohort boundaries | 08 | `tables/table7_cohort_boundary_robustness.csv` |
+| Table 8 (App. D) – age × cohort | 07 | `tables/table8_cohort_age_slopes.csv` (Wald tests printed in the notebook) |
 
 Sample sizes quoted in the text (e.g. 736,403 / 719,144 units in 2023/2024; 7,703,984 training and
 2,571,353 test observations) are printed in the notebooks.
