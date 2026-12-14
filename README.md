@@ -67,7 +67,7 @@ downloads run in the background.
 |---|---|---|
 | Figure 1 – coverage by year | 03 | `figures/fig01_coverage_by_year.png` (the paper's version was drawn in Excel from the same numbers) |
 | Figure 2 – feed-in type, tariffs, prices | 01 | `figures/fig02_feed_in_type_tariffs.png` |
-| Table 2 – cohort-FE OLS | 05 | `tables/table2_descriptive_statistics_validation_sample.csv` |
+| Table 2 – descriptive statistics of the validation sample | 05 | `tables/table2_descriptive_statistics_validation_sample.csv` |
 | Figure 3 – distribution of physical-model errors | 05 | `figures/fig03_physical_model_error_distribution.png` |
 | Figure 4 – binned errors | 06 | `figures/fig04_binned_errors.png` |
 | Figure 5 – errors by commissioning year | 06 | `figures/fig05_errors_by_commissioning_year.png` |
@@ -79,7 +79,7 @@ downloads run in the background.
 | Figure 8 – NUTS-3 bias maps | 07 | `figures/fig08_nuts3_bias_maps.png` |
 | Figure 9 (App. A) | 06 | `figures/fig09_errors_by_commissioning_and_observation_year.png` |
 | Table 6 (App. B) – OLS without year FE | 07 | `tables/table6_ols_no_year_fe_*.csv` |
-| Table 7 (App. C) – cohort boundaries | 08 | `tables/table7_cohort_boundary_robustness.csv` |
+| Table 7 (App. C) – cohort boundaries | 08 | `tables/table7_coefficients.csv` (Panels A and B), `table7_year_effects.csv` (Panel C), `table7_cohort_boundary_robustness.csv` (summary by specification) |
 | Table 8 (App. D) – age × cohort | 07 | `tables/table8_cohort_age_slopes.csv` (Wald tests printed in the notebook) |
 
 Sample sizes quoted in the text (e.g. 736,403 / 719,144 units in 2023/2024; 7,703,984 training and
